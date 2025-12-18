@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Bot Uber</string>
+    <string name="accessibility_service_description">O DriveLink lê a tela para automatizar o aceite de corridas.</string>
+</resources>
